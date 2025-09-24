@@ -130,23 +130,6 @@ Ensure you have the following dependencies installed:
 - PySide6 (`pip install PySide6`)
 - pynput (`pip install pynput`)
 
----
-
-### Contribution Guidelines
-
-Community contributions are welcomed! Here’s how you can help:
-
-- **Report Bugs or Suggest Features**: Submit an issue via the [Issues](https://github.com/dev-Vanilla/AirCursor/issues) page.
-- **Submit Pull Requests**: Fork the project, make your changes, and submit a pull request with detailed descriptions of your improvements.
-- **Spread the Word**: Share AirCursor with others who might find it useful!
-
-When contributing code, please ensure:
-- Your code adheres to the project's coding standards.
-- You include clear and concise documentation for any new features.
-- You test your changes thoroughly before submitting.
-
----
-
 ### License
 
 This project is licensed under the [AGPL v3](https://www.gnu.org/licenses/agpl-3.0.txt). For more details, see the [LICENSE](LICENSE) file.
